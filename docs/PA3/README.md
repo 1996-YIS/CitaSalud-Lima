@@ -1,20 +1,20 @@
 # Producto Académico N.° 3 – CitaSalud Lima
 
-Esta carpeta contiene el informe editable del PA3 y su material de soporte.
+Esta carpeta corresponde al informe del PA3 de Taller de Proyectos 1.
 
-## Documento principal
-Subir aquí el archivo Word final aprobado por el equipo, con un único nombre y versión oficial, por ejemplo:
-`PA3_CitaSalud_Lima_Final.docx`.
+## Documento Word
+Subir aquí el archivo Word final consolidado, una vez revisado por el equipo. Mantener un único archivo oficial, por ejemplo `PA3_CitaSalud_Lima_Final.docx`.
 
-## Secciones del PA3
+## Contenido requerido
 1. Control de hitos.
 2. Línea base de alcance, cronograma y costos.
-3. Gestión de cambios.
-4. Definición del PMV-1.
-5. Plan y casos de prueba.
-6. Seguimiento y lista de cotejo.
+3. Seguimiento de desempeño: PV, EV, AC, SV y SPI, solo cuando existan datos de corte verificables.
+4. Sistema de gestión de cambios.
+5. Definición del PMV-1.
+6. Plan y casos de prueba.
+7. Seguimiento y lista de cotejo.
 
-## Integridad académica
-CR-01 se mantiene como **propuesto / pendiente de ratificación** mientras no exista una decisión real del equipo documentada con fecha y responsables. El criterio 7 de la lista de cotejo se marca **No** hasta que el cambio haya sido aprobado, implementado y respaldado con evidencia verificable.
+## Estado de CR-01
+La propuesta CR-01 se registró en [Issue #22](https://github.com/1996-YIS/CitaSalud-Lima/issues/22), pero permanece abierta y pendiente de ratificación. El criterio 7 se conserva como **No** hasta contar con aprobación, implementación y pruebas auténticas.
 
-No mantener versiones contradictorias del informe en esta carpeta. Conservar un único documento final y, si se requiere historial, usar el historial de commits de GitHub.
+No mantener versiones contradictorias del informe. El historial de commits permite conservar la trazabilidad de las revisiones.
