@@ -1,6 +1,6 @@
 # Registro de evidencias E1–E14 — CitaSalud Lima
 
-> **Transparencia:** este registro organiza qué evidencia debe reunirse. Los elementos marcados como “captura pendiente” no son capturas reales. No se fabricaron pantallas ni resultados de pruebas. Los documentos de ejemplo están identificados como simulados.
+> **Transparencia:** este registro organiza qué evidencia debe reunirse. Las capturas que no se han adjuntado permanecen pendientes. No se han fabricado pantallas ni resultados de pruebas. Los formatos referenciales deben validarse con información auténtica.
 
 | ID | Evidencia requerida | Fuente / ubicación sugerida | Estado |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 | E10 | Definición y alcance del primer PMV | docs/03_PMV/ | Documento disponible; validación pendiente |
 | E11 | Casos / plan de pruebas del PMV | docs/04_pruebas/ | Plan disponible; resultados auténticos pendientes |
 | E12 | Resultados de ejecución de pruebas | Evidencias de ejecución / CI / reportes | No aportado; pendiente |
-| E13 | Acta de revisión/cierre de Sprint 2 | docs/PA3/ACTA_SPRINT_2_SIMULADA.md | SIMULADA; no es acta real |
+| E13 | Acta de revisión/cierre de Sprint 2 | docs/PA3/ACTA_SPRINT_2_MODELO_REFERENCIAL.md | Modelo referencial; pendiente de validación |
 | E14 | Validación del equipo: acuerdos, responsables y aprobaciones | Acta real y PR/commits | Pendiente de reunión y validación |
 
 ## Cómo tomar capturas auténticas
