@@ -2,4 +2,6 @@
 
 Flujo: solicitud → clasificación → análisis de impacto → decisión → actualización del backlog/línea base → implementación → pruebas → cierre.
 
-No marcar una CR como aprobada sin fecha, decisión y responsables reales. La CR-01 descrita en el PA3 se mantiene propuesta para ratificación. El cierre de un sprint no demuestra, por sí solo, que se haya aprobado y aplicado un cambio formal.
+CR-01 está registrada como Issue [#22](https://github.com/1996-YIS/CitaSalud-Lima/issues/22) en estado **abierto, propuesta y pendiente de ratificación**. No está aprobada ni implementada. No marcar el criterio 7 del PA3 como “Sí” hasta que existan aprobación real, PR y pruebas verificables.
+
+Toda decisión debe quedar registrada con fecha, participantes y responsables.
