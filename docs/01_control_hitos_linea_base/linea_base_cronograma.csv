@@ -1,0 +1,12 @@
+Fase,Sprint/Semanas,Entregable,Esfuerzo_h
+Inicio y alcance,1-2,"Acta, interesados, problema y alcance",30
+Análisis,3-5,"Requisitos, autorización, observación y medición inicial",60
+Diseño,6-8,"Arquitectura, interfaces, modelo de datos y prototipo",66
+Construcción Sprint 0,8,"Repositorio, Docker, BD, CI y esqueleto",16
+Construcción Sprint 1,9-10,"RF-01 a RF-03",48
+Construcción Sprint 2,11-12,"RF-04 a RF-06",52
+Construcción Sprint 3,13-14,"RF-07 a RF-09",46
+Construcción Sprint 4,15-16,"RF-10 y RF-11",30
+Construcción Sprint 5,17-18,"RF-12 a RF-15",52
+Pruebas y piloto,19-22,"Pruebas, capacitación, piloto y evaluación SUS",80
+Cierre,23-24,"Informe, manual, repositorio y sustentación",40
