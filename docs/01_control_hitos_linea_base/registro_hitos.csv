@@ -1,0 +1,13 @@
+ID,Hito,Semana planificada,Criterio de aceptación,Responsable,Estado,Fecha real,Enlace evidencia
+H1,Concepción y alcance,2,"PA1: problema alcance requisitos y arquitectura",Yonathan,"Reportado en entregables previos; evidencia por vincular",, 
+H2,Requisitos y línea base,5,"Autorización entrevistas y medición inicial",Yonathan,"Reportado/en curso; verificar autorización y mediciones",,
+H3,Diseño y prototipo,8,"Interfaces modelo de datos y validación",Yissel,"Reportado; adjuntar prototipo y validación",,
+H3a,Entorno de construcción,8,"Repositorio Docker CI y tablero",Jesús,"Repositorio existente; adjuntar capturas Docker/CI/tablero",,
+H4a,Sprint 1,10,"RF-01 a RF-03 probados",Jesús,"Pendiente de verificar con acta y pruebas",,
+H4b,Sprint 2,12,"RF-04 a RF-06 demostrados",Jesús,"Cierre reportado el 12/11/2026; adjuntar acta original",,
+H4c,Sprint 3,14,"RF-07 a RF-09 probados",Jesús,Pendiente de actualización,,
+H4d,Sprint 4,16,"RF-10 y RF-11 probados",Jesús,Pendiente de actualización,,
+H4,PMV integrado,18,"Requisitos Must y pruebas",Yonathan,Pendiente,,
+H5a,Inicio de piloto,20,"Autorización capacitación y consentimiento",Yissel,Pendiente,,
+H5,Pruebas y piloto,22,"Pruebas y SUS ≥ 68",Jesús,Pendiente,,
+H6,Entrega final,24,"Informe manual y sustentación",Yissel,Pendiente,,
